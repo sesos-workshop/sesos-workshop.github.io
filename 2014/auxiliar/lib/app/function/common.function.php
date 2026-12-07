@@ -458,8 +458,8 @@ function show_tips($message,$url= '', $time = 3,$title = '',$exit = true){
 	}else{
 		$message = filter_html(nl2br($message));
 	}
-	if(file_exists(TEMPLATE.'common/showTips.html')){
-		include(TEMPLATE.'common/showTips.html');
+	if(file_exists(TEMPLATE.'common/showtips.html')){
+		include(TEMPLATE.'common/showtips.html');
 		if($exit){exit;}
 	}
 	echo<<<END

@@ -383,7 +383,7 @@ class user extends Controller{
 		}
 		$this->assign('msg',$msg);
 		if (is_wap()) {
-			$this->display('loginWap.html');
+			$this->display('loginwap.html');
 		}else{
 			$this->display('login.html');
 		}

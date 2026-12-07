@@ -23,7 +23,7 @@
 <?php } ?>
 
 <body style="overflow:hidden;" oncontextmenu="return core.contextmenu();" id="page-editor">
-	<?php include(TEMPLATE.'common/navbarShare.html');?>
+	<?php include(TEMPLATE.'common/navbarshare.html');?>
 	<div class="frame-main">
 		<div class='frame-left'>
 			<ul id="folder-list-tree" style="margin-top:10px;" class="ztree"></ul>
@@ -44,7 +44,7 @@
 			</div>
 		</div><!-- / frame-right end-->
 	</div><!-- / frame-main end-->
-	<?php include(TEMPLATE.'common/footerCommon.html');?>
+	<?php include(TEMPLATE.'common/footercommon.html');?>
 	<script type="text/javascript">
 		AUTH  = {'explorer.fileDownload':<?php echo $canDownload;?>};
 		G.project = "<?php echo (isset($_GET['project'])?clear_html($_GET['project']):'') ;?>";

@@ -102,7 +102,7 @@ define(function(require, exports) {
 	//http://photoswipe.com/documentation/faq.html
 	return function(imagePath,appStatic,appStaticDefault){
 		require.async([
-			appStaticDefault+'PhotoSwipe/photoSwipe.html',
+			appStaticDefault+'PhotoSwipe/photoswipe.html',
 			appStatic+'PhotoSwipe/photoswipe.min',
 			appStatic+'PhotoSwipe/photoswipe-ui-default.min',
 			appStatic+'PhotoSwipe/photoswipe.css',

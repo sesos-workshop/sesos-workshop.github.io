@@ -37,7 +37,7 @@ class explorer extends Controller{
 		}
 		$this->assign('dir',$dir);
 		if ($this->config['forceWap']) {
-			$this->display('explorerWap.html');
+			$this->display('explorerwap.html');
 		}else{
 			$this->display('index.html');
 		}
