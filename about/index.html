@@ -12,57 +12,90 @@
     <link rel="stylesheet" href="assets/css/magnific-popup.css">
     <link rel="stylesheet" href="assets/css/default.css">
     <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .about-banner {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .about-container {
+            width: calc(100% - 3rem);
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .about-description {
+            max-width: 75ch;
+        }
+
+        .about-description h1,
+        #events h2 {
+            font-size: 24px;
+            margin-bottom: 1.25rem;
+        }
+
+        .about-description p {
+            margin-bottom: 1.5rem;
+            text-align: left;
+        }
+
+        .table-scroll {
+            overflow-x: auto;
+        }
+
+        .table-scroll table {
+            min-width: 760px;
+        }
+    </style>
 </head>
 
 <body>
 
-    <img src="assets/images/banner-2.png" alt="banner">
+    <img class="about-banner" src="assets/images/banner-2.png" alt="SESoS/WDES workshop banner">
 
-    <br><br>
     <section id="description" class="contact-area pt-50 pb-50 white-bg">
 
-        <div class="com-margem">
+        <div class="about-container">
+          <div class="about-description">
 
-            <h4 style="margin-left: 10px;  margin-right: 10px;">Presentation</h4>
-            <p style="margin-left: 10px;  margin-right: 10px; text-align: justify;">
+            <h1>Presentation</h1>
+            <p>
             Systems-of-Systems (SoS) have become increasingly complex and frequently used in highly distributed, dynamic, 
             and even open environments. SoS refer to evolving software systems, where constituent systems (themselves systems in 
             their own right) work cooperatively to fulfill specific, complex missions, facing software engineering researchers and 
             practitioners with substantial challenges.</p>
 
-            <br/>
-
-            <p style="margin-left: 10px;  margin-right: 10px; text-align: justify;">In parallel, Software Ecosystem (SECO) has also become an important research topic in software engineering, addressing social 
+            <p>In parallel, Software Ecosystem (SECO) has also become an important research topic in software engineering, addressing social
             issues along with technical aspects of software development. SoS and SECO are closely related, also naturally distributed so as 
             the distribution of development teams, along with the inherent difficulties of coordination and communication.</p>
             
-            <br/>
-
-            <p style="margin-left: 10px;  margin-right: 10px; text-align: justify;">In this scenario, Distributed Software Development (DSD) deals with distributed resources to reduce cost and reach new IT markets. 
+            <p>In this scenario, Distributed Software Development (DSD) deals with distributed resources to reduce cost and reach new IT markets.
             Inherent problems and challenges of software engineering are thus amplified and become more critical when those three topics need 
             to be analyzed together.</p>
 
-            <br/>
-
-            <p style="margin-left: 10px;  margin-right: 10px; text-align: justify;">SESoS/WDES provides researchers and practitioners a forum to exchange ideas and experiences, 
+            <p>SESoS/WDES provides researchers and practitioners a forum to exchange ideas and experiences,
             analyze research and development issues, discuss promising solutions, and propose theoretical foundations for development and e
             volution of complex systems, inspiring visions for the future of software engineering for SoS, SECO, and DSD and paving the way 
             for a more structured community effort.</p>
             
+          </div>
         </div>
          
     </section>
 
     <section id="events" class="contact-area pt-50 pb-50 white-bg">
-    <h4 style="margin-left: 10px;  margin-right: 10px;">Event List</h4>
-    <table class="table" style="margin-left: 10px;  margin-right: 15px;">
+      <div class="about-container">
+        <h2>Event List</h2>
+        <div class="table-scroll" role="region" aria-label="Event list" tabindex="0">
+    <table class="table">
             <thead>
                 <tr>
-                    <th style="width: 10%">Year</th>
-                    <th style="width: 40%">Edition</th>
-                    <th style="width: 30%">Location</th>
-                    <th style="width: 10%">Website</th>
-                    <th style="width: 10%">Proceedings</th>
+                    <th scope="col" style="width: 10%">Year</th>
+                    <th scope="col" style="width: 40%">Edition</th>
+                    <th scope="col" style="width: 30%">Location</th>
+                    <th scope="col" style="width: 10%">Website</th>
+                    <th scope="col" style="width: 10%">Proceedings</th>
                 </tr>
             </thead>
             <tbody>
@@ -117,7 +150,7 @@
                     <td>2020</td>
                     <td>Joint 8th International Workshop on Software Engineering for Systems-of-Systems 
                         and 14th Workshop on Distributed Software Development, Software Ecosystems and 
-                        Systems-of-Systems</td></td>
+                        Systems-of-Systems</td>
                     <td>Virtual (originally in Salvador, BA, Brazil)</td>
                     <td><a href="../2020/index.html" target="_blank">Website</a></td>
                     <td><a href="https://ieeexplore.ieee.org/xpl/conhome/9093928/proceeding" target="_blank">Proceedings</a></td>
@@ -126,7 +159,7 @@
                     <td>2019</td>
                     <td>Joint 7th International Workshop on Software Engineering for Systems-of-Systems 
                         and 13th Workshop on Distributed Software Development, Software Ecosystems and 
-                        Systems-of-Systems</td></td>
+                        Systems-of-Systems</td>
                     <td>Montréal, QC, Canada</td>
                     <td><a href="../2019/index.html" target="_blank">Website</a></td>
                     <td><a href="https://dl.acm.org/citation.cfm?id=3355284" target="_blank">Proceedings</a></td>
@@ -255,6 +288,8 @@
 
             </tbody>
         </table>
+        </div>
+      </div>
     </section>
 
         <footer id="footer" class="footer-area">
