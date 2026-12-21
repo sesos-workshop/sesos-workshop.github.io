@@ -4,9 +4,9 @@ This repository contains the website and related archive for the **International
 
 ## Overview
 
-SESoS is the result of the evolution and merger of two workshops: the *International Workshop on Software Engineering for Systems-of-Systems* (SESoS) and the *Workshop on Distributed Software Development, Software Ecosystems and Systems-of-Systems* (WDES), which evolved from the former *Workshop on Distributed Software Development* (WDDS). The SESoS workshop series initially focused on systems-of-systems (SoS), a class of systems that has been studied for several years within Systems Engineering and remain a relevant research topic, given the ever-increasing complexity and scale of contemporary systems, as well as the impact these systems can have on various application domains. The trend of software evolution and the unprecedented reliance of the economy and society upon software-intensive systems have led many SoS to be fundamentally driven by software, i.e., being software-intensive as well. On the other hand, the characteristics that make SoS unique are the same ones that pose significant challenges to both Systems Engineering and Software Engineering.
+SESoS is the result of the evolution and merger of two workshops: the *International Workshop on Software Engineering for Systems-of-Systems* (SESoS) and the *Workshop on Distributed Software Development, Software Ecosystems and Systems-of-Systems* (WDES), which evolved from the former *Workshop on Distributed Software Development* (WDDS). The SESoS workshop series initially focused on systems-of-systems (SoS), a class of systems that has been studied for several years within Systems Engineering and remains a relevant research topic, given the ever-increasing complexity and scale of contemporary systems, as well as the impact these systems can have on various application domains. The trend of software evolution and the unprecedented reliance of the economy and society on software-intensive systems have led many SoS to be fundamentally software-driven, i.e., software-intensive as well. On the other hand, the characteristics that make SoS unique are the same ones that pose significant challenges to both Systems Engineering and Software Engineering.
 
-The WDES workshop series focused on SoS, ecosystems, and distribution. Sofware ecosystems (SECO) is also an important research topic in Software Engineering because it addresses social and technical issues, as well as the technical aspects of software development. The novelty of SECO lies in considering the dynamic, uncontrolled interplay between internal and external actors and artifacts that help maintain a common technological platform. However, the lack of analytical models and real-world case studies hampers the consolidation of a body of knowledge on the topic.
+The WDES workshop series focused on SoS, ecosystems, and distribution. Software ecosystems (SECO) is also an important research topic in Software Engineering because it addresses social and technical issues, as well as the technical aspects of software development. The novelty of SECO lies in considering the dynamic, uncontrolled interplay between internal and external actors and artifacts that help maintain a common technological platform. However, the lack of analytical models and real-world case studies hampers the consolidation of a body of knowledge on the topic.
 
 The primary goal of SESoS is to provide a forum for exchanging ideas and experiences, analyzing research and development challenges, discussing promising solutions, and proposing inspiring visions for the future of SoS and SECO.
 
@@ -19,6 +19,7 @@ The primary goal of SESoS is to provide a forum for exchanging ideas and experie
 ├── index.html                # Main entry point and landing page
 ├── README.md                 # This file
 ├── about/                    # Workshop overview and history
+│   └── proceedings/          # WDDS and WDES proceedings volumes
 ├── 2027/                     # Current workshop edition
 │   ├── index.html            # Workshop homepage
 │   ├── dates.html            # Important dates
@@ -112,6 +113,7 @@ The year folders (2013-2026) are historical archives and should remain unchanged
 | Dates | Important dates | `/2027/dates.html` |
 | Topics | Non-exhaustive list of topics of interest | `/2027/topics.html` |
 | Submission | Author guidelines and submission process | `/2027/submission.html` |
+| Accepted Papers | Accepted papers to the current edition | `/2027/papers.html` |
 | Committee | Program Committee members | `/2027/committee.html` |
 | Organizers | Workshop organizers and Steering Committee members | `/2027/organizers.html` |
 
@@ -147,11 +149,11 @@ No build process or server-side runtime is required.
 
 Add a new edition:
 
-1. Create new year directory (e.g., `2028/`)
+1. Create a new year directory (e.g., `2028/`)
 2. Copy structure from previous year
 3. Update content and links
 4. Update [`index.html`](index.html) to link to new edition
-5. Update [`about/index.html`](about/index.html) by including a new row on the top of the table that lists past SESoS editions.
+5. Update [`about/index.html`](about/index.html) by including a new row at the top of the table that lists past SESoS editions.
 
 Update 2027 information:
 
@@ -161,8 +163,8 @@ Update 2027 information:
 
 Fix broken links:
 
-- Search for broken link across files
-- Update with correct relative path
+- Search for broken links across files
+- Update with the correct relative path
 - Test locally before committing
 
 ### File Naming Conventions
